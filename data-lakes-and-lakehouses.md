@@ -42,13 +42,13 @@ A data lake architecture is typically divided into distinct layers to streamline
 ```mermaid
 graph TD
     A[Data Sources] --> B[Ingestion Layer]
-    B --> C[Raw Data Layer (Landing Zone)]
-    C --> D[Processed Data Layer (Cleansing Zone)]
-    D --> E[Curated Data Layer (Analytics Zone)]
+    B --> C[Raw Data Layer / Landing Zone]
+    C --> D[Processed Data Layer / Cleansing Zone]
+    D --> E[Curated Data Layer / Analytics Zone]
     E --> F[Data Consumers]
     F --> F1[BI Tools]
-    F --> F2[Data Science]
-    F --> F3[APIs]
+    F --> F2[Data Science Workloads]
+    F --> F3[APIs and Applications]
 ```
 # Challenges with Data Lakes
 
