@@ -1,4 +1,4 @@
-# Data Lifecycle Management
+[# Data Lifecycle Management
 
 Data lifecycle management refers to the process of handling data through its entire lifecycle, from initial generation and collection to storage, processing, analysis, and eventual deletion or archival. This lifecycle ensures that data remains accessible, secure, and useful throughout its lifespan.
 
@@ -180,3 +180,4 @@ Data lifecycle management is a critical aspect of modern data engineering. By ef
 
 ### **Next Steps**
 Explore the next chapter: [Data Warehousing Concepts](data-warehousing-concepts)
+](https://github.com/sungov/data-engineering-bible/wiki/data-lifecycle-management#phases-of-the-data-lifecycle)
