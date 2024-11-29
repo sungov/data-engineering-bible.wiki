@@ -1,4 +1,4 @@
-[# Data Lifecycle Management
+# Data Lifecycle Management
 
 Data lifecycle management refers to the process of handling data through its entire lifecycle, from initial generation and collection to storage, processing, analysis, and eventual deletion or archival. This lifecycle ensures that data remains accessible, secure, and useful throughout its lifespan.
 
