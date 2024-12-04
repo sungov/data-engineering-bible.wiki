@@ -70,18 +70,3 @@ Welcome to the **Data Engineering Bible**, a comprehensive resource covering the
 - [Real-Time Analytics Use Case](case-studies-and-tutorials#real-time-analytics-use-case)
 
 ---
-
-### **How to Use This Wiki**
-1. Navigate to any topic by clicking the links above.
-2. Each topic contains detailed explanations, diagrams, and best practices.
-3. Feel free to contribute by suggesting edits or adding new sections!
-
----
-
-### **Next Steps**
-1. **Create Pages**:
-   - For each link (e.g., `[Introduction to Data Engineering](introduction-to-data-engineering)`), create a corresponding page in the wiki.
-2. **Add Content**:
-   - Start with high-level overviews and expand each section with detailed content, diagrams, and examples.
-
-Let me know if you need help drafting content for specific sections!
